@@ -15,6 +15,20 @@ type Publication = {
 
 const publications: Publication[] = [
     {
+        title: 'Learning Where to Store: Query-Aware Replication for Partition-Based Nearest Neighbor Search',
+        url: '/files/replication_paper_2026.pdf',
+        authors: 'Zachary Ives, Jiaming Liang, Erik Waingarten, Tian Zhang',
+        venue: 'ICLR 2027',
+        summary:
+            "Partition-based nearest neighbor search indexes such as IVF and ScaNN split a dataset into lists and scan selected lists at query time. One way to improve recall is to assign points to multiple lists. We investigate how to use past queries to optimize this assignment. We give a simple greedy approximation algorithm and demonstrate that it improves IVF's recall-latency tradeoff. Integrating it into ScaNN yields <a href='https://github.com/HNSWbeatsLSH/QA-ScaNN' target='_blank' rel='noopener noreferrer'>QA-ScaNN</a>, the fastest CPU method on two datasets in the <a href='https://vector-index-bench.github.io/overview.html' target='_blank' rel='noopener noreferrer'>VIBE benchmark</a>.",
+        selected: true,
+    },
+    {
+        title: 'Provably Near-Optimal PQ in the Extended Zador Model',
+        url: 'https://arxiv.org/abs/2611.31579',
+        authors: 'Amir Ingber, Edo Liberty',
+    },
+    {
         title: 'Attention via Black-Box Vector Search',
         url: 'https://arxiv.org/abs/2610.10135',
         authors: 'Alexandr Andoni, Krish Singal, Styopa Zharkov',
@@ -158,7 +172,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
                     I am a Computer Science Ph.D. student at the <a class="link" {...external} href="https://theory.cis.upenn.edu/people/">University of Pennsylvania</a>, where I am lucky to be advised by <a class="link" {...external} href="https://sites.google.com/site/erikwaing/home/">Erik Waingarten</a> and <a class="link" {...external} href="https://sanjeevkhanna.org/">Sanjeev Khanna</a>. I use ideas and tools from theoretical computer science to better understand problems that arise in machine learning and search systems, such as <em>nearest neighbor search</em>, <em>quantization</em>, and <em>attention</em>. My overarching goal is to develop algorithmic approaches that are theoretically principled while aligning with the constraints and objectives of real-world systems.
                 </p>
                 <p>
-                    In summer 2026, I interned at <a class="link" {...external} href="https://www.pinecone.io/">Pinecone</a>, hosted by <a class="link" {...external} href="https://scholar.google.com/citations?user=0IkkBzQAAAAJ&hl=en">Amir Ingber</a> and <a class="link" {...external} href="https://edoliberty.com/">Edo Liberty</a>. We developed and maintain <a class="link" {...external} href="https://vq-bench.com/">VQ-bench</a>, an open-source benchmark for vector quantization.
+                    In summer 2026, I interned at <a class="link" {...external} href="https://www.pinecone.io/">Pinecone</a>, working with <a class="link" {...external} href="https://scholar.google.com/citations?user=0IkkBzQAAAAJ&hl=en">Amir Ingber</a> and <a class="link" {...external} href="https://edoliberty.com/">Edo Liberty</a>. We developed and maintain <a class="link" {...external} href="https://vq-bench.com/">VQ-bench</a>, an open-source benchmark for vector quantization.
                 </p>
                 <p>
                     My research is supported by an
